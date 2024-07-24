@@ -34,3 +34,6 @@ vd: batch, epochs, unit,...
      - Loại bài toán: Phân loại, hồi quy, xếp hạng, v.v.
      - Mục tiêu đánh giá: Đánh giá độ chính xác tổng thể, khả năng phát hiện sai sót, khả năng khái quát hóa, v.v.
      - Đặc điểm của dữ liệu: Kích thước dữ liệu, độ ồn, sự mất cân bằng lớp, v.v.
+
+# Validation Set.
+- chúng tôi không đo lường hiệu suất của chúng trên bộ thử nghiệm; Điều này sẽ thừa nhận khả năng các siêu tham số này chỉ hoạt động tốt cho bộ thử nghiệm nhưng không khái quát hóa để tiếp tục dữ liệu. Thay vào đó, chúng tôi giới thiệu tập dữ liệu thứ ba được gọi là validation set. Đối với mỗi lựa chọn siêu tham số, chúng tôi đào tạo mô hình liên quan bằng cách sử dụng bộ đào tạo và đánh giá hiệu suất trên validation set.. Cuối cùng, chúng tôi chọn mô hình hoạt động tốt nhất trên bộ xác thực và đo lường hiệu suất của nó trên bộ thử nghiệm. Về nguyên tắc, điều này sẽ đưa ra một ước tính hợp lý về hiệu suất thực sự.
